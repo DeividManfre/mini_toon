@@ -1,12 +1,19 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
-
 name = "mini-toon"
-version = "0.1.0"
-description = "Simple TOON parser and converter for LLM pipelines"
-authors = [
-    {name = "Your Name"}
-]
-
+version = "0.1.1"
+description = "Simple TOON parser and converter for AI pipelines"
+readme = "README.md"
 requires-python = ">=3.8"
 
+authors = [
+  { name = "Deivid Manfre" }
+]
+
 dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]

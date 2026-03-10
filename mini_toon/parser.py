@@ -2,22 +2,18 @@ def _parse_value(value):
 
     value = value.strip()
 
-    # arrays
     if "|" in value:
         return [_parse_value(v) for v in value.split("|")]
 
-    # boolean
     if value.lower() == "true":
         return True
 
     if value.lower() == "false":
         return False
 
-    # int
     if value.isdigit():
         return int(value)
 
-    # float
     try:
         return float(value)
     except:
